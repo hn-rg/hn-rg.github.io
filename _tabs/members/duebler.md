@@ -19,7 +19,7 @@ Besides my university education, I gained profound practical experience in algor
 
 |Year|Publication|
 |----|-----------|
-|2026| Stephan Dübler, Jana Hofmann, Boris Köpf, Stavros Volos <br>**Principled Design of Indexing Functions for Memory Coloring** <br>  <a href="https://www.usenix.org/conference/usenixsecurity26/presentation/duebler" target="_blank">USENIX Security 2026</a> , <a Distinguished Artifact Award Winner </a>|
+|2026| Stephan Dübler, Jana Hofmann, Boris Köpf, Stavros Volos <br>**Principled Design of Indexing Functions for Memory Coloring** <br>  <a href="https://www.usenix.org/conference/usenixsecurity26/presentation/duebler" target="_blank">USENIX Security 2026</a> , Distinguished Artifact Award Winner </a>|
 |2026| Sebastian Holler, Anna Piscitelli, Jannik Albrecht, Stephan Dübler, Ghassan Karame, Clara Schneidewind <br>**On Identifying Sound Conditions for Frontrunning Resistance** <br>  <a href="https://dl.acm.org/doi/10.1145/3830454.3846677" target="_blank">CCS 2026</a> | 
 |2025| Stephan Dübler, Federico Badaloni, Pedro Moreno-Sanchez, Clara Schneidewind <br>**Atomic Transfer Graphs: Secure-by-design Protocols for Heterogeneous Blockchain Ecosystems** <br> <a href="https://www.computer.org/csdl/proceedings-article/csf/2025/108100a016/26w6qFVNMfS" target="_blank">CSF 2025</a> , <a href="https://arxiv.org/abs/2501.17786" target="_blank">arXiv</a> | 
 |2022| Marcel Altendeitering, Stephan Dübler, Tobias Moritz Guggenberger <br>**Data Quality in Data Ecosystems: Towards a Design Theory** <br> <a href="https://aisel.aisnet.org/amcis2022/DataEcoSys/DataEcoSys/3" target="_blank">AMCIS 2022</a> | 
