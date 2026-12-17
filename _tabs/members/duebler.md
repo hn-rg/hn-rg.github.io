@@ -27,6 +27,8 @@ Besides my university education, I gained profound practical experience in algor
 
 ## Presentations
 
+- **Principled Design of Indexing Functions for Memory Coloring:** <br> Paper presentation at USENIX Security 2026, Baltimore, MD, USA
+
 - **Atomic Transfer Graphs: Secure-by-design Protocols for Heterogeneous Blockchain Ecosystems:** <br> Paper presentation at IEEE Computer Security Foundations Symposium (CSF 2025), Santa Cruz, CA, USA
                                                     <br> Invited Talk at VISA Research, San Francisco, CA, USA (06/2025)
 
@@ -40,11 +42,16 @@ Besides my university education, I gained profound practical experience in algor
 
 ## Scientific Service
 
-- External Reviewer: The Science of Blockchain Conference 2025 (SBC'25)
-- External Reviewer: IEEE Transactions on Information Forensics & Security (Since 2025)
+- External Reviewer:
+    * Network and Distributed System Security Symposium 2027 (NDSS)
+    * IEEE Computer Security Foundations Symposium 2026 & 2027 (CSF)
+    * The Science of Blockchain Conference 2025 & 2026 (SBC)
+    * IEEE Transactions on Information Forensics & Security (Since 2025)
+    * ACM SIGSAC Conference on Computer and Communications Security 2024 (CCS)
 
 ## Awards
 
+- Distinguished Artifact Award: for the artifact accompanying the publication "Principled Design of Indexing Functions for Memory Coloring" at USENIX Security 2026
 - Scholarship: Deutschlandstipendium supported by Ruth and Gert Massenberg-Foundation, Sensolytics GmbH (2018 - 2022)
 
 ## Short CV
