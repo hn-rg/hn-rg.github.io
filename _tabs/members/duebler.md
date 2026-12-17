@@ -15,8 +15,6 @@ Besides my university education, I gained profound practical experience in algor
 
 ## Publications
 
-\item[\textbf{[1]}]  \href{https://www.usenix.org/conference/usenixsecurity26/presentation/duebler}{\textbf{}}. \textit{35th USENIX Security Symposium}, USENIX Association, 2026, \textbf{Distinguished Artifact Award Winner}
-
 |Year|Publication|
 |----|-----------|
 |2026| Stephan Dübler, Jana Hofmann, Boris Köpf, Stavros Volos <br>**Principled Design of Indexing Functions for Memory Coloring** <br>  <a href="https://www.usenix.org/conference/usenixsecurity26/presentation/duebler" target="_blank">USENIX Security 2026</a> , Distinguished Artifact Award Winner </a>|
